@@ -39,6 +39,8 @@ export const pinnedSites: Site[] = [
   { name: 'Gin', url: 'https://gin-gonic.com/zh-cn/' },
   { name: 'Vite', url: 'https://cn.vite.dev/guide/' },
   { name: 'deepseek', url: 'https://chat.deepseek.com/' },
+  { name: 'glm', url: 'https://chatglm.cn/' },
+  { name: 'kimi', url: 'https://www.kimi.com/' },
 ]
 
 // 侧边栏网站分类
@@ -52,7 +54,11 @@ export const categories: Category[] = [
       { name: 'huggingface模型仓库', url: 'https://huggingface.co/' },
       { name: 'deepseek', url: 'https://deepseek.com/' },
       { name: '硅基流动', url: 'https://www.siliconflow.cn/' },
-      { name: '千问AI平台', url: 'https://www.qianwenai.com/' },
+      { name: '千问', url: 'https://www.qianwenai.com/' },
+      { name: '深度求索', url: 'https://www.deepseek.com/' },
+      { name: '智谱', url: 'https://www.zhipuai.cn/zh' },
+      { name: '月之暗面', url: 'https://www.moonshot.cn/' },
+      { name: 'minimax', url: 'https://www.minimax.cn/' },
     ],
   },
   {
