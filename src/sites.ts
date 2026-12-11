@@ -95,6 +95,8 @@ export const categories: Category[] = [
       { name: 'mybatis', url: 'https://mybatis.org/mybatis-3/zh_CN/index.html' },
       { name: 'mybatis-plus', url: 'https://baomidou.com/' },
       { name: 'mybatis-flex', url: 'https://mybatis-flex.com/' },
+      { name: 'rustfs', url: 'https://docs.rustfs.com/zh' },
+      { name: 'justauth', url: 'https://www.justauth.cn/' },
       { name: 'sa-token', url: 'https://sa-token.cc/' },
       { name: 'RuoYi-Plus', url: 'https://plus-doc.dromara.org/' },
       { name: 'RuoYi', url: 'https://ruoyi.vip/' },
